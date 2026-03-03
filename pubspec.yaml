@@ -1,0 +1,138 @@
+name: vcqrublapp
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ============================================
+  # 🎨 UI & Design
+  # ============================================
+  cupertino_icons: ^1.0.6
+  google_fonts: ^8.0.0
+  flutter_svg: ^2.0.10+1
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+  animations: ^2.0.11
+
+  # ============================================
+  # 🔄 State Management (New + Existing)
+  # ============================================
+  flutter_bloc: ^9.1.1           # NEW - BLoC pattern
+  equatable: ^2.0.5              # NEW - Value equality
+  provider: ^6.1.1               # KEEP - For gradual migration
+  
+  # ============================================
+  # 🛣️ Navigation & Routing
+  # ============================================
+  go_router: ^17.0.1             # NEW - Advanced routing
+  
+  # ============================================
+  # 🔧 Functional Programming
+  # ============================================
+  dartz: ^0.10.1                 # NEW - Either for error handling
+  
+  # ============================================
+  # 🌐 Network & API
+  # ============================================
+  dio: ^5.4.3+1                  # NEW - HTTP client
+  http: ^1.2.0                   # KEEP - Existing fallback
+  connectivity_plus: ^6.1.5      # NEW - Network connectivity
+  internet_connection_checker: ^3.0.1  # NEW - Internet check
+  
+  # ============================================
+  # 💾 Local Storage
+  # ============================================
+  shared_preferences: ^2.2.2
+  flutter_secure_storage: ^10.0.0
+  hive: ^2.2.3                   # NEW - Fast local DB
+  hive_flutter: ^1.1.0           # NEW - Hive Flutter support
+  
+  # ============================================
+  # 🔥 Firebase (Optional - Uncomment if needed)
+  # ============================================
+  firebase_core: ^4.4.0         # NEW - Firebase core
+  firebase_messaging: ^16.1.1   # NEW - FCM notifications
+  firebase_analytics: ^12.1.1    # NEW - Analytics (optional)
+  
+  # ============================================
+  # 📱 Device & Platform
+  # ============================================
+  device_info_plus: ^12.3.0
+  package_info_plus: ^9.0.0
+  url_launcher: ^6.2.5
+  permission_handler: ^12.0.1
+  
+  # ============================================
+  # 🖼️ Media & Files
+  # ============================================
+  image_picker: ^1.0.7
+  file_picker: ^10.3.10
+  path_provider: ^2.1.2
+  
+  # ============================================
+  # 🔐 Security & Encryption
+  # ============================================
+  crypto: ^3.0.3
+  encrypt: ^5.0.3
+  
+  # ============================================
+  # 🌍 Localization & Formatting
+  # ============================================
+  intl: ^0.20.2
+  
+  # ============================================
+  # 📊 Utilities & Helpers
+  # ============================================
+  logger: ^2.0.2+1               # NEW - Advanced logging
+  uuid: ^4.3.3
+  collection: ^1.18.0
+  
+  # ============================================
+  # 🎯 Other Existing Dependencies
+  # ============================================
+  # Add your other existing dependencies here
+  # (barcode scanner, pdf viewer, etc.)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # ============================================
+  # 🧪 Testing
+  # ============================================
+  bloc_test: ^10.0.0              # NEW - BLoC testing
+  mocktail: ^1.0.3               # NEW - Mocking
+  mockito: ^5.4.4                # NEW - Mocking alternative
+  
+  # ============================================
+  # 🏗️ Code Generation
+  # ============================================
+  build_runner: ^2.4.8           # NEW - Code generation
+  hive_generator: ^2.0.1         # NEW - Hive models
+  json_serializable: ^6.7.1      # NEW - JSON serialization (optional)
+  flutter_lints: ^6.0.0
+  
+  # ============================================
+  # 📝 Linting
+  # ============================================
+
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/svg/
+  
